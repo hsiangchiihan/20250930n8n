@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: my-n8n-service   # 這是 Render 服務名稱，可以自己改
+    env: docker
+    plan: free             # 先用 Render 免費方案測試
+    autoDeploy: true
+    envVars:
+      - key: N8N_BASIC_AUTH_ACTIVE
+        value: 'true'
+      - key: N8N_BASIC_AUTH_USER
+        value: 'admin'
+      - key: N8N_BASIC_AUTH_PASSWORD
+        value: '你的密碼'
+      - key: N8N_HOST
+        value: 'my-n8n-service.onrender.com'
+      - key: N8N_PORT
+        value: '5678'
+      - key: TZ
+        value: 'Asia/Taipei'
